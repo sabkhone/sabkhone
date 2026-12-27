@@ -20,6 +20,7 @@
   <img src="assets/pedometer-reports.png" width="220" alt="قدم‌شمار — گزارش">
   <img src="assets/pedometer-settings.png" width="220" alt="قدم‌شمار — تنظیمات و پوسته‌ها">
   <img src="assets/pedometer-history.png" width="220" alt="قدم‌شمار — تقویم تاریخچه">
+  <img src="assets/pedometer-route.png" width="220" alt="قدم‌شمار — نقشه مسیر">
 </p>
 
 ---
